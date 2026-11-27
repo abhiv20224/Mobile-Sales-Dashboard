@@ -35,5 +35,4 @@ This project presents an interactive Mobile Sales Dashboard developed using Micr
 3. Explore the interactive visuals and filters.
 
 ## 👨‍💻 Author
-Your Name
 Abhishek Verma
